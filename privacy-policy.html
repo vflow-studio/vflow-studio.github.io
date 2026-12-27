@@ -1,1 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SubFlow | V-Flow Studio</title>
+  <style>
+    :root {
+      --bg: #121417;
+      --card: #1b1f24;
+      --text: #e6e8eb;
+      --muted: #9aa4b2;
+      --accent: #e0a96d;
+      --border: #2a3038;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 2.25rem;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    p, li {
+      color: var(--text);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.5rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for SubFlow</h1>
+    <p class="meta">
+      <strong>Developer:</strong> V-Flow Studio<br />
+      <strong>Effective Date:</strong> December 27, 2026<br />
+      <strong>Contact:</strong> <a href="mailto:flowappdev.support@gmail.com">flowappdev.support@gmail.com</a>
+    </p>
 
+    <p>
+      V-Flow Studio built the <strong>SubFlow</strong> Android application as a freemium app with an optional one-time Pro upgrade. This Privacy Policy explains how SubFlow handles your information, device permissions, and third-party services.
+    </p>
+
+    <h2>1. Screen Capture &amp; On-Device Text Recognition (OCR)</h2>
+    <p>
+      SubFlow uses Android's <code>MediaProjection</code> (screen capture) and floating overlay permissions strictly when you explicitly start a translation session.
+    </p>
+    <ul>
+      <li>Screen frames within your selected capture area are processed temporarily in device memory using on-device Optical Character Recognition (Google ML Kit) to extract subtitle or menu text.</li>
+      <li><strong>No Recording or Uploads:</strong> V-Flow Studio does not record video, save screenshots, or transmit screen images to any V-Flow Studio server.</li>
+      <li>You can stop screen capture at any time via the floating control pill or the persistent Android notification.</li>
+    </ul>
+
+    <h2>2. Local App Data</h2>
+    <p>
+      Your Wordbook entries, Custom Glossary terms, Translation Memory log, ROI box profiles, and app preferences are stored <strong>locally on your device</strong>. V-Flow Studio does not operate backend user accounts and does not collect or view your personal study data.
+    </p>
+
+    <h2>3. Optional Bring-Your-Own-Key (BYOK) Translation APIs</h2>
+    <p>
+      SubFlow works offline by default. If you optionally choose to enable cloud translation using your own API key (such as Google Cloud Translation API or Google Gemini API):
+    </p>
+    <ul>
+      <li>Your API key is stored locally on your device and is never shared with V-Flow Studio.</li>
+      <li>Only the recognized text strings needed for translation are sent directly from your device to your chosen API provider over encrypted HTTPS.</li>
+      <li>Data processed by Google Cloud or Gemini APIs is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>4. Advertising (Google AdMob — Free Tier)</h2>
+    <p>
+      The free version of SubFlow displays advertisements inside the main app interface using <strong>Google AdMob</strong> (no ads are displayed on floating overlays). AdMob and its advertising partners may automatically collect certain data, including:
+    </p>
+    <ul>
+      <li>Device identifiers (such as the Android Advertising ID)</li>
+      <li>IP address and approximate location (derived from IP)</li>
+      <li>App interaction and ad performance diagnostics</li>
+    </ul>
+    <p>
+      This data is used to serve, personalize (where permitted), and measure advertisements, as well as to prevent fraud. Upgrading to <strong>SubFlow Pro</strong> disables all AdMob ads. Learn more about how Google uses data from partner apps at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Partner Sites Policy</a>.
+    </p>
+
+    <h2>5. In-App Purchases (Google Play Billing)</h2>
+    <p>
+      One-time Pro upgrades are processed securely through <strong>Google Play Billing</strong>. V-Flow Studio does not collect, process, or store your payment card details or billing address. Purchase status is verified via Google Play to unlock Pro features and restore purchases across your devices.
+    </p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Because SubFlow does not create user accounts or store personal data on V-Flow Studio servers, you have direct control over your data at all times:
+    </p>
+    <ul>
+      <li><strong>Delete App Data:</strong> Clear your Wordbook, Glossary, or Translation Memory inside the app, clear SubFlow's storage in Android Settings, or uninstall the app to permanently remove all local data and stored API keys.</li>
+      <li><strong>Manage Ad Personalization:</strong> You can reset or delete your Android Advertising ID at any time under <em>Android Settings &rarr; Privacy &rarr; Ads</em>.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      SubFlow is not directed to children under the age of 13, and V-Flow Studio does not knowingly collect personal information from children. If you believe a child has provided personal data through a third-party service used in the app, please contact us so we can assist.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time (for example, when adding new features). Any updates will be posted on this page with a revised effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have any questions or privacy requests regarding SubFlow, please contact V-Flow Studio at <a href="mailto:flowappdev.support@gmail.com">flowappdev.support@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 V-Flow Studio. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
