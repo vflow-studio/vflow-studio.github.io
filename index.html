@@ -3,18 +3,124 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>V-Flow Studio</title>
+  <title>V-Flow Studio — Independent Android Apps</title>
   <style>
-    body { font-family: -apple-system, sans-serif; background: #121417; color: #e6e8eb; display: grid; place-items: center; min-height: 100vh; margin: 0; text-align: center; }
-    a { color: #e0a96d; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    :root {
+      --bg: #121417;
+      --card: #1b1f24;
+      --text: #e6e8eb;
+      --muted: #9aa4b2;
+      --accent: #e0a96d;
+      --border: #2a3038;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      width: 100%;
+      max-width: 680px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 2rem;
+      color: var(--accent);
+    }
+    .tagline {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+    }
+    .app-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      background: rgba(255, 255, 255, 0.02);
+      margin-bottom: 1.75rem;
+    }
+    .app-card h2 {
+      margin: 0 0 0.4rem;
+      font-size: 1.25rem;
+    }
+    .app-card p {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .pill {
+      font-size: 0.82rem;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.2rem 0.75rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <div>
+  <main>
     <h1>V-Flow Studio</h1>
-    <p>Independent Android apps crafted for clarity and learning.</p>
-    <p><a href="privacy-policy.html">SubFlow Privacy Policy</a> &middot; <a href="mailto:flowappdev.support@gmail.com">Support</a></p>
-  </div>
+    <p class="tagline">Independent Android apps crafted for clarity, privacy, and everyday learning.</p>
+
+    <section class="app-card">
+      <h2>SubFlow: Live Pinyin Subtitles</h2>
+      <p>
+        A lightweight floating subtitle translator and Mandarin learning companion for Chinese dramas and apps—featuring real-time Pinyin, tap-to-speak audio, custom glossaries, and offline on-device OCR.
+      </p>
+      <div class="pills">
+        <span class="pill">Works Offline</span>
+        <span class="pill">Pinyin &amp; TTS</span>
+        <span class="pill">Custom Glossary</span>
+        <span class="pill">Wordbook</span>
+      </div>
+    </section>
+
+    <nav>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+      <a href="mailto:flowappdev.support@gmail.com">Support</a>
+    </nav>
+
+    <footer>
+      &copy; 2026 V-Flow Studio. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
