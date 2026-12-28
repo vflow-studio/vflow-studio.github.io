@@ -1,16 +1,14 @@
-## Hi there 👋
+# V-Flow Studio
 
-<!--
-**vflow-studio/vflow-studio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Official developer website and legal documentation for **V-Flow Studio** Android applications.
 
-Here are some ideas to get you started:
+## Apps
+* **SubFlow: Live Pinyin Subtitles** — Real-time floating subtitle translator and Mandarin learning companion with Pinyin, tap-to-speak TTS, Custom Glossary, Wordbook, and offline on-device OCR.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Live Links
+* **Website:** https://vflow-studio.github.io/
+* **Privacy Policy:** https://vflow-studio.github.io/privacy-policy.html
+* **Terms of Service:** https://vflow-studio.github.io/terms-of-service.html
+
+## Support
+For feedback, bug reports, or privacy requests, contact **flowappdev.support@gmail.com**.
